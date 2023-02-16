@@ -54,4 +54,4 @@ There is only one command: **/alonsorftb**\
 
 ### /alonsolevels reload
 **Description:** Reload configuration **(Restart recommended)**\
-**Permission:** alonsolevels.admin
+**Permission:** alonsorftb.admin
