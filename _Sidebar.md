@@ -10,4 +10,4 @@
 ## Plugin stats
 + [bStats](https://bstats.org/plugin/bukkit/AlonsoRFTB/8714)
 ## Developer API
-+ [AlonsoLevelsAPI](https://github.com/AlonsoAliaga/AlonsoRFTB/wiki/AlonsoRFTBAPI)
++ [AlonsoRFTBAPI](https://github.com/AlonsoAliaga/AlonsoRFTB/wiki/AlonsoRFTBAPI)
