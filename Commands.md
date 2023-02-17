@@ -52,6 +52,6 @@ There is only one command: **/alonsorftb**\
 **Description:** Toggle arena state (enable/disable)\
 **Permission:** alonsorftb.admin
 
-### /alonsolevels reload
+### /alonsorftb reload
 **Description:** Reload configuration **(Restart recommended)**\
 **Permission:** alonsorftb.admin
