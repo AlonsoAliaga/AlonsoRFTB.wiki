@@ -8,6 +8,6 @@
 ## Features
 + [Features list](https://www.spigotmc.org/resources/X/)
 ## Plugin stats
-+ [bStats](https://bstats.org/plugin/bukkit/AlonsoRFTB/8714)
++ [bStats](https://bstats.org/plugin/bukkit/AlonsoRFTB/17679)
 ## Developer API
 + [AlonsoRFTBAPI](https://github.com/AlonsoAliaga/AlonsoRFTB/wiki/AlonsoRFTBAPI)
