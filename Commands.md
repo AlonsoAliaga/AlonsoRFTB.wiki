@@ -12,6 +12,14 @@ There is only one command: **/alonsorftb**\
 **Description:** Joins a random game.\
 **Permission:** alonsorftb.play-again
 
+### /alonsorftb arenas
+**Description:** Open arena menu.\
+**Permission:** No permission.
+
+### /alonsorftb arenas \<player>
+**Description:** Open arena menu for player.\
+**Permission:** alonsorftb.admin
+
 ### /alonsorftb runnershop
 **Description:** Open runners shop.\
 **Permission:** No permission.
